@@ -1,12 +1,12 @@
 ## Hey, I'm Martin 👋
 
-我用 Go 写后端，偶尔写 Python。家里有三只猫。红虎斑缅因负责巡逻，布偶负责监工，长毛三花负责睡觉。
+我用 Go 写后端，偶尔写 Python。家里有三只猫。红虎斑缅因负责巡逻，蓝双色布偶负责监工，长毛三花负责睡觉。
 
 我喜欢把重复的工作写成工具。最近在折腾 [go-start](https://github.com/Martindeeepdark/go-start)，想让脚手架在项目上线半年后，还能帮我和 AI 给老服务加接口、补测试、查漏掉的路由。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <img alt="从左到右是红虎斑缅因、布偶和长毛三花。方块深浅代表每天的贡献次数。" src="./assets/day.svg" width="100%">
+  <img alt="从左到右是红虎斑缅因、蓝双色布偶和长毛三花。方块深浅代表每天的贡献次数。" src="./assets/day.svg" width="100%">
 </picture>
 
 **常用**　Go · Python · PostgreSQL · MySQL · Redis · Docker · Kubernetes

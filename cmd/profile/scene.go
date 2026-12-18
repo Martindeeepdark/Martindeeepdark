@@ -108,7 +108,7 @@ func draw(c Calendar, night bool) string {
 		tiles = []string{"#273455", "#326187", "#4498ac", "#80d8c4", "#ffe599"}
 	}
 	f(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 275" role="img" aria-labelledby="title">
-<title id="title">%d contributions · 红虎斑缅因、布偶和长毛三花</title>
+<title id="title">%d contributions · 红虎斑缅因、蓝双色布偶和长毛三花</title>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>
  <clipPath id="round"><rect width="900" height="275" rx="14"/></clipPath>
@@ -155,9 +155,9 @@ func draw(c Calendar, night bool) string {
 		f(`<path fill="%s" d="M%d 114v-4h3v-4h2v8z"/>`, tiles[1], i*97%900)
 	}
 	f(`<g transform="translate(66 54)"><g class="patrol"><g class="turn"><g class="bounce"><g transform="scale(3)"><g class="stand">%s</g><g class="stride">%s</g></g></g></g></g></g>
- <g transform="translate(414 54)"><g class="tail"><path stroke="#202039" stroke-width="10" fill="none" d="M42 53h23v-4h7v-9"/><path stroke="#725247" stroke-width="5" fill="none" d="M42 53h23v-4h7v-9"/></g><g transform="scale(3)">%s</g></g>
+ <g transform="translate(414 54)"><g class="tail"><path stroke="#202039" stroke-width="10" fill="none" d="M42 53h23v-4h7v-9"/><path stroke="#7787a3" stroke-width="5" fill="none" d="M42 53h23v-4h7v-9"/></g><g transform="scale(3)">%s</g></g>
  <g transform="translate(711 72)"><g class="breathe"><g transform="scale(3)">%s</g></g><path class="sleep" fill="%s" d="M85 -8v-3h7l-7 7v3h12v-3h-7l7-7v-3H85Z"/></g></g>
- <g font-family="ui-monospace,monospace" font-size="11" fill="%s">`, sprite(walk, "#f79242", "#ae4222"), sprite(stride, "#f79242", "#ae4222"), sprite(sit, "#dfc8ae", "#654a42"), sprite(nap, "#f19d52", "#434256"), ink, ink)
+ <g font-family="ui-monospace,monospace" font-size="11" fill="%s">`, sprite(walk, "#f79242", "#ae4222"), sprite(stride, "#f79242", "#ae4222"), sprite(sit, "#c3cfdf", "#647492"), sprite(nap, "#f19d52", "#434256"), ink, ink)
 	dx := 848.0 / float64(len(c.Weeks))
 	prev := -100
 	for i, w := range c.Weeks {
