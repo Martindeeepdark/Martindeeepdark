@@ -25,7 +25,7 @@
 - 2026-12-18　[go-common v0.1.1](https://github.com/Martindeeepdark/go-common/releases/tag/v0.1.1)
 - 2026-01-11　[go-start v1.3.5](https://github.com/Martindeeepdark/go-start/releases/tag/v1.3.5)
 
-**最近推送**　[go-start](https://github.com/Martindeeepdark/go-start) · [go-common](https://github.com/Martindeeepdark/go-common) · [seckill-go](https://github.com/Martindeeepdark/seckill-go)
+**最近推送**　[seckill-go](https://github.com/Martindeeepdark/seckill-go) · [go-start](https://github.com/Martindeeepdark/go-start) · [go-common](https://github.com/Martindeeepdark/go-common)
 
 **公开原创仓库的主语言**　Go × 6　HTML × 1　JavaScript × 1　TypeScript × 1
 <!-- activity:end -->
